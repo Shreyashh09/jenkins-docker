@@ -27,7 +27,7 @@ pipeline {
                 // Stop any old container first (ignore errors)
                 sh 'docker rm -f ${CONTAINER_NAME} || true'
                 // Run new container
-                sh 'docker run -d -p 5000:5000 --name ${CONTAINER_NAME} ${IMAGE_NAME}'
+                sh 'docker run -d -p 5002:5000 --name ${CONTAINER_NAME} ${IMAGE_NAME}'
             }
         }
 
